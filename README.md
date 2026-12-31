@@ -39,15 +39,9 @@ The public release contains a self-contained installer. It installs BeatVideo St
 
 Windows SmartScreen may show a warning for a new unsigned build. The SHA-256 checksum and release assets are available on the GitHub release page. Do not download binaries from unofficial mirrors.
 
-## YouTube setup
+## YouTube
 
 Open the YouTube tab, click **Sign in with Google**, choose an account and approve access in the browser. The application keeps the connection locally on your Windows machine.
-
-For extended Analytics mode, enable **YouTube Analytics API** in the Google Cloud project and grant:
-
-```text
-https://www.googleapis.com/auth/yt-analytics.readonly
-```
 
 ## Data and privacy
 
