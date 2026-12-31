@@ -1,63 +1,63 @@
 # BeatVideo Studio
 
-[![Latest release](https://img.shields.io/github/v/release/brzybeats/BeatVideo-Studio?display_name=tag&sort=semver&label=download)](https://github.com/brzybeats/BeatVideo-Studio/releases/latest)
+[![Последний релиз](https://img.shields.io/github/v/release/brzybeats/BeatVideo-Studio?display_name=tag&sort=semver&label=скачать)](https://github.com/brzybeats/BeatVideo-Studio/releases/latest)
 [![Windows](https://img.shields.io/badge/platform-Windows%20x64-111210?logo=windows&logoColor=d4ff00)](https://github.com/brzybeats/BeatVideo-Studio/releases/latest)
-[![License](https://img.shields.io/badge/license-proprietary-red)](LICENSE)
+[![Лицензия](https://img.shields.io/badge/license-proprietary-red)](LICENSE)
 
-**BeatVideo Studio** is a Windows desktop app for turning a music track and cover art into a finished beat video and publishing it to YouTube.
+**BeatVideo Studio** — приложение для Windows, которое превращает музыкальный трек и обложку в готовое видео для бита и помогает публиковать его на YouTube.
 
-> Built for beatmakers who want to create, schedule and publish without jumping between several tools.
+> Инструмент для битмейкеров: создание, планирование и публикация видео в одном приложении.
 
-## Download
+## Скачать
 
-**[Download the latest Windows x64 release](https://github.com/brzybeats/BeatVideo-Studio/releases/latest)**
+**[Скачать последнюю версию для Windows x64](https://github.com/brzybeats/BeatVideo-Studio/releases/latest)**
 
-The public release contains a self-contained installer. It installs BeatVideo Studio and its FFmpeg components into the folder you choose. FFmpeg is not added to the system `PATH` and is not installed as a separate system application.
+В релиз входит автономный установщик. Он устанавливает BeatVideo Studio и компоненты FFmpeg в выбранную папку. FFmpeg не добавляется в системный `PATH` и не устанавливается как отдельная программа.
 
-## Features
+## Возможности
 
-- Export a still-image music video to MP4.
-- Resolution presets from 720p to 4K.
-- 24, 30 and 60 FPS output.
-- Local audio and cover-art drag-and-drop.
-- YouTube sign-in through the official Google authorization page.
-- Multi-channel support.
-- Named metadata templates with the `{beat}` variable.
-- Queue publishing for different channels.
-- Scheduled YouTube publication.
-- Upload history and channel statistics.
-- Automatic draft recovery after restart.
-- Signed update verification through GitHub Releases.
-- Light and dark themes with the BeatVideo visual style.
+- Экспорт видео из музыкального трека и статичной обложки в MP4.
+- Разрешение от 720p до 4K.
+- Частота кадров 24, 30 и 60 FPS.
+- Загрузка музыки и обложки через проводник или перетаскивание.
+- Вход на YouTube через официальную страницу авторизации Google.
+- Поддержка нескольких каналов.
+- Именованные шаблоны метаданных с переменной `{beat}`.
+- Очередь публикаций для разных каналов.
+- Отложенная публикация на YouTube.
+- История загрузок и статистика каналов.
+- Автоматическое восстановление черновика после перезапуска.
+- Проверка подписанных обновлений через GitHub Releases.
+- Светлая и тёмная темы в фирменном стиле BeatVideo.
 
-## Installation
+## Установка
 
-1. Download `BeatVideo-Setup-*.exe` from the latest release.
-2. Run the installer and choose an installation folder.
-3. Choose whether to create a desktop shortcut.
-4. Start BeatVideo Studio from the installed folder or shortcut.
+1. Скачайте `BeatVideo-Setup-*.exe` из последнего релиза.
+2. Запустите установщик и выберите папку программы.
+3. При необходимости включите создание ярлыка на рабочем столе.
+4. Запустите BeatVideo Studio из папки установки или с ярлыка.
 
-Windows SmartScreen may show a warning for a new unsigned build. The SHA-256 checksum and release assets are available on the GitHub release page. Do not download binaries from unofficial mirrors.
+Windows SmartScreen может показать предупреждение для новой неподписанной сборки. Контрольная сумма SHA-256 и файлы релиза находятся на странице релиза GitHub. Не скачивайте программу из сторонних источников.
 
 ## YouTube
 
-Open the YouTube tab, click **Sign in with Google**, choose an account and approve access in the browser. The application keeps the connection locally on your Windows machine.
+Откройте вкладку YouTube, нажмите **Войти через Google**, выберите аккаунт и подтвердите доступ в браузере. Подключение хранится локально на компьютере пользователя.
 
-## Data and privacy
+## Данные и конфиденциальность
 
-- YouTube tokens and local account data stay on the user's Windows machine.
-- Projects, templates, queue data and history are stored locally.
-- BeatVideo does not upload media anywhere except the services the user explicitly selects.
+- Токены YouTube и данные подключённых аккаунтов хранятся на компьютере пользователя.
+- Проекты, шаблоны, очередь и история сохраняются локально.
+- BeatVideo не отправляет медиафайлы никуда, кроме сервисов, которые пользователь явно выбрал.
 
-## Support
+## Поддержка
 
-- [Report a bug](https://github.com/brzybeats/BeatVideo-Studio/issues/new?template=bug_report.md)
-- [Request a feature](https://github.com/brzybeats/BeatVideo-Studio/issues/new?template=feature_request.md)
-- Read [SUPPORT.md](SUPPORT.md) before opening an issue.
-- For security issues, follow [SECURITY.md](SECURITY.md) and do not open a public issue.
+- [Сообщить об ошибке](https://github.com/brzybeats/BeatVideo-Studio/issues/new?template=bug_report.md)
+- [Предложить функцию](https://github.com/brzybeats/BeatVideo-Studio/issues/new?template=feature_request.md)
+- Перед созданием Issue прочитайте [SUPPORT.md](SUPPORT.md).
+- Уязвимости отправляйте по инструкции в [SECURITY.md](SECURITY.md), а не через публичный Issue.
 
-## License
+## Лицензия
 
-BeatVideo Studio is proprietary software. The source code and binaries are not licensed for redistribution, modification or reverse engineering unless the copyright holder gives written permission. See [LICENSE](LICENSE).
+BeatVideo Studio — проприетарное программное обеспечение. Исходный код и бинарные файлы нельзя распространять, изменять или использовать для создания производных работ без письменного разрешения правообладателя. Подробности — в [LICENSE](LICENSE).
 
-FFmpeg components bundled with the installer are distributed under their applicable FFmpeg build licenses. See the `licenses` directory installed with the application and the release notes.
+Компоненты FFmpeg в установщике распространяются по применимым лицензиям FFmpeg. Подробности находятся в папке `licenses` установленной программы и в описании релиза.
