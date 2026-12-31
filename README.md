@@ -20,7 +20,8 @@ The public release contains a self-contained installer. It installs BeatVideo St
 - Resolution presets from 720p to 4K.
 - 24, 30 and 60 FPS output.
 - Local audio and cover-art drag-and-drop.
-- YouTube OAuth sign-in and multi-channel support.
+- YouTube sign-in through the official Google authorization page.
+- Multi-channel support.
 - Named metadata templates with the `{beat}` variable.
 - Queue publishing for different channels.
 - Scheduled YouTube publication.
@@ -40,7 +41,7 @@ Windows SmartScreen may show a warning for a new unsigned build. The SHA-256 che
 
 ## YouTube setup
 
-The first YouTube connection uses a Google OAuth Desktop client configured by the publisher. The JSON file is used only while preparing a distributable build; end users sign in through Google in the app and do not need that JSON.
+Open the YouTube tab, click **Sign in with Google**, choose an account and approve access in the browser. The application keeps the connection locally on your Windows machine.
 
 For extended Analytics mode, enable **YouTube Analytics API** in the Google Cloud project and grant:
 
@@ -53,7 +54,6 @@ https://www.googleapis.com/auth/yt-analytics.readonly
 - YouTube tokens and local account data stay on the user's Windows machine.
 - Projects, templates, queue data and history are stored locally.
 - BeatVideo does not upload media anywhere except the services the user explicitly selects.
-- Never commit OAuth JSON files, signing keys, tokens or `.sig` files from private test builds.
 
 ## Support
 
